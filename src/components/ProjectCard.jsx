@@ -5,7 +5,7 @@ import './ProjectCard.css';
 // One accent colour per project index
 const ACCENTS = ['#22d3ee', '#a855f7', '#f59e0b', '#10b981'];
 
-function ProjectCard({ title, problemStatement, insights, tools, githubLink, liveLink, image, imageAlt, index = 0 }) {
+function ProjectCard({ title, problemStatement, insights, tools, githubLink, liveLink, liveLabel = 'Live Demo', image, imageAlt, index = 0 }) {
   const accent = ACCENTS[index % ACCENTS.length];
 
   return (
@@ -72,7 +72,7 @@ function ProjectCard({ title, problemStatement, insights, tools, githubLink, liv
               className="project-live-btn"
               style={{ background: accent }}
             >
-              <FaExternalLinkAlt /> Live Demo
+              <FaExternalLinkAlt /> {liveLabel}
             </a>
           )}
         </div>

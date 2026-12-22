@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.07M retail transactions: what drives sales | Gnaneswar Raju</title>
+<meta name="description" content="An analysis of 1.07 million transactions from a UK online retailer in Python, SQL, Excel and Power BI.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://gnaneswar10.vercel.app/retail-analysis.html">
+<meta property="og:title" content="1.07M retail transactions: SQL, Excel and Power BI analysis">
+<meta property="og:description" content="Large orders are 9% of orders but 44% of sales. Findings, method and limits.">
+<meta property="og:image" content="https://gnaneswar10.vercel.app/retail-dashboard.jpg">
+<link rel="icon" href="/favicon.svg">
+<style>
+:root{--bg:#f6f8fb;--fg:#17212f;--mut:#51607a;--line:#d5dde9;--ac:#1f5fa8}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1626;--fg:#e8eef8;--mut:#a3b3cc;--line:#26354f;--ac:#8fbdf3}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:48px 20px 72px}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h2{font-size:23px;margin:44px 0 10px}p,li{max-width:68ch}.m{color:var(--mut)}a{color:var(--ac)}img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin:18px 0 4px}
+table{border-collapse:collapse;width:100%}td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+</style></head><body><main>
+<p class="m"><a href="/">Gnaneswar Raju</a> · December 2026</p>
+<h1>A small share of orders brings in nearly half of this retailer’s sales</h1>
+<p>I analysed 1.07 million transactions from a UK online giftware retailer that sells to 43 countries. The question: where does revenue come from, and what should management act on?</p>
+<p><a href="https://github.com/Gnaneswar10/RETAIL-BUSINESS-INTELLIGENCE-AND-SALES-ANALYTICS">Code, SQL, Excel workbook and Power BI file on GitHub</a></p>
+<img src="/retail-dashboard.jpg" width="1350" height="760" alt="Power BI overview: £19M net sales, 40K orders, £497 average order value, 5,852 customers">
+<h2>What I found</h2>
+<table><tr><td>9% → 44%</td><td>Orders above £1,000 are 9% of orders but 44% of sales, which points to wholesale buyers.</td></tr>
+<tr><td>10% → 63%</td><td>The top 10% of registered customers generate 63% of registered-customer sales.</td></tr>
+<tr><td>22% → 80%</td><td>22% of products make 80% of sales.</td></tr>
+<tr><td>37.5%</td><td>September to November brings in 37.5% of annual net sales.</td></tr></table>
+<h2>What I would recommend</h2>
+<ul><li>Plan stock and staffing for September to November by August.</li><li>Give the top 10% of customers account management and track how recently they ordered.</li><li>Review slow-selling products: half the catalogue brings about 5% of sales.</li></ul>
+<img src="/retail-customers.jpg" loading="lazy" alt="Power BI customer analysis page">
+<h2>How I did it</h2>
+<ul><li><b>Python:</b> removed 34,335 duplicate rows and labelled each line as a sale, return, stock write-off, fee or bad debt.</li><li><b>SQL:</b> 13 queries, one per business question, using CTEs and window functions.</li><li><b>Excel:</b> a dashboard with SUMIFS, INDEX/MATCH, PivotTables and Power Query.</li><li><b>Power BI:</b> a star schema, 24 DAX measures and four pages, checked against the SQL totals.</li></ul>
+<img src="/retail-sales.jpg" loading="lazy" alt="Power BI sales performance page">
+<h2>Limits</h2>
+<p>The data has no costs, so it shows sales and not profit. It covers one retailer from 2009 to 2011. About 23% of sale lines have no customer ID and are left out of customer figures.</p>
+<p class="m">Data: Online Retail II, UCI Machine Learning Repository (Chen, 2012), CC BY 4.0. Contact: <a href="mailto:gnaneswarraju10@gmail.com">gnaneswarraju10@gmail.com</a></p>
+</main></body></html>

@@ -19,7 +19,9 @@ function Projects() {
         'Limit: the data has no costs, so it measures sales, not profit.'
       ],
       tools: ['SQL', 'Python', 'Excel', 'Power Query', 'Power BI', 'DAX'],
-      githubLink: 'https://github.com/Gnaneswar10/RETAIL-BUSINESS-INTELLIGENCE-AND-SALES-ANALYTICS'
+      githubLink: 'https://github.com/Gnaneswar10/RETAIL-BUSINESS-INTELLIGENCE-AND-SALES-ANALYTICS',
+      liveLink: '/retail-analysis.html',
+      liveLabel: 'Read the case study'
     },
     {
       title: 'Global Electronics Retail Analytics',
