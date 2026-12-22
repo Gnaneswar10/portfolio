@@ -14,7 +14,7 @@ import { Analytics } from '@vercel/analytics/react';
 // All scrollable section IDs in order
 const SECTIONS = [
   'home','about','skills','projects',
-  'training','certifications','achievements','resume','contact',
+  'training','certifications','resume','contact',
 ];
 
 function AppContent({ theme, toggleTheme }) {

@@ -3,9 +3,9 @@ import { FaGithub, FaExternalLinkAlt, FaChartLine, FaTools, FaLightbulb } from '
 import './ProjectCard.css';
 
 // One accent colour per project index
-const ACCENTS = ['#22d3ee', '#a855f7', '#f59e0b'];
+const ACCENTS = ['#22d3ee', '#a855f7', '#f59e0b', '#10b981'];
 
-function ProjectCard({ title, problemStatement, insights, tools, githubLink, liveLink, index = 0 }) {
+function ProjectCard({ title, problemStatement, insights, tools, githubLink, liveLink, image, imageAlt, index = 0 }) {
   const accent = ACCENTS[index % ACCENTS.length];
 
   return (
@@ -18,17 +18,19 @@ function ProjectCard({ title, problemStatement, insights, tools, githubLink, liv
         <h3 className="project-title">{title}</h3>
       </div>
 
+      {image && <img src={image} alt={imageAlt} className="project-image" loading="lazy" />}
+
       <div className="project-body">
         <div className="project-section">
           <h4 className="section-heading">
-            <FaLightbulb className="section-icon problem-icon" /> Problem Statement
+            <FaLightbulb className="section-icon problem-icon" /> The question
           </h4>
           <p className="section-text">{problemStatement}</p>
         </div>
 
         <div className="project-section">
           <h4 className="section-heading">
-            <FaChartLine className="section-icon insight-icon" /> Core Insights
+            <FaChartLine className="section-icon insight-icon" /> What I found
           </h4>
           <ul className="insights-list">
             {insights?.map((insight, i) => (

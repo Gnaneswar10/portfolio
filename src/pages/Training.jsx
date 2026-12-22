@@ -1,32 +1,30 @@
 import React from 'react';
-import { FaLaptopCode, FaCheckCircle, FaBriefcase, FaCloud } from 'react-icons/fa';
+import { FaLaptopCode, FaCheckCircle, FaCloud } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 import './Training.css';
 
 function Training() {
   const experiences = [
     {
-      title: 'Cloud Infrastructure Training',
-      organization: 'Microsoft Azure',
+      title: 'Java Maestro: GUI Application Training',
+      organization: 'Lovely Professional University',
+      status: 'Jun – Jul 2025',
+      icon: <FaLaptopCode />,
+      details: [
+        "Built a time-tracking and daily activity system with Bootstrap, PHP and MySQL",
+        "Added scheduling, reminders and task editing"
+      ],
+      tools: ['PHP', 'MySQL', 'Bootstrap']
+    },
+    {
+      title: 'Introduction to Cloud Infrastructure',
+      organization: 'Microsoft Learn',
       status: 'Completed',
       icon: <FaCloud />,
       details: [
-        "Mastered core concepts of Azure Architecture and cloud services.",
-        "Awarded a trophy for Introduction to Cloud Infrastructure."
+        "Completed one introductory module on Azure architecture and services"
       ],
-      tools: ['Azure', 'Cloud Infrastructure']
-    },
-    {
-      title: 'Java Maestro Training',
-      organization: 'Training Program',
-      status: 'Completed',
-      icon: <FaLaptopCode />,
-      details: [
-        "Developed a time-tracking system using Bootstrap, PHP, and MySQL",
-        "Implemented scheduling, reminders, and workflow logic",
-        "Designed a responsive UI for efficient task management"
-      ],
-      tools: ['Java', 'PHP', 'MySQL', 'Bootstrap']
+      tools: ['Azure basics']
     }
   ];
 
@@ -45,9 +43,9 @@ function Training() {
 
   return (
     <div className="page-wrapper container section-padding">
-        <h2 className="section-title gradient-text">Experience & Training</h2>
+        <h2 className="section-title gradient-text">Training</h2>
         <p className="section-subtitle">
-          Professional internships, training, and continuous learning that enhanced my practical skills.
+          Structured training outside regular coursework.
         </p>
 
         <motion.div 

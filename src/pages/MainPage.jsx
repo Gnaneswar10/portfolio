@@ -5,7 +5,6 @@ import Skills from './Skills';
 import Projects from './Projects';
 import Training from './Training';
 import Certifications from './Certifications';
-import Achievements from './Achievements';
 import Resume from './Resume';
 import Contact from './Contact';
 import PlanetDecoration from '../components/PlanetDecoration';
@@ -43,11 +42,6 @@ function MainPage() {
       <section id="certifications" style={sectionStyle}>
         <PlanetDecoration type="moon" />
         <Certifications />
-      </section>
-
-      <section id="achievements" style={sectionStyle}>
-        <PlanetDecoration type="star" />
-        <Achievements />
       </section>
 
       <section id="resume" style={sectionStyle}>

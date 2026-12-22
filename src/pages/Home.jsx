@@ -1,24 +1,22 @@
 import React from 'react';
 import Button from '../components/Button';
 import { FaPaperPlane, FaBriefcase, FaFileDownload, FaGithub, FaLinkedin, FaEnvelope, FaChevronDown, FaChartBar, FaFileExcel } from 'react-icons/fa';
-import { SiOpenjdk, SiPython, SiMysql, SiDjango } from 'react-icons/si';
+import { SiPython, SiMysql } from 'react-icons/si';
 import { motion } from 'framer-motion';
 import ScrambleText from '../components/ScrambleText';
 import './Home.css';
 
 const stats = [
-  { value: '3',   label: 'Projects' },
-  { value: '15+', label: 'Skills' },
-  { value: '3',   label: 'Certifications' },
+  { value: '1.07M', label: 'Transactions analysed' },
+  { value: '13',    label: 'SQL business queries' },
+  { value: '2027',  label: 'Graduating' },
 ];
 
 const techStack = [
-  { icon: SiOpenjdk,   label: 'Java' },
-  { icon: SiPython,    label: 'Python' },
   { icon: SiMysql,     label: 'MySQL' },
   { icon: FaChartBar,  label: 'Power BI' },
-  { icon: SiDjango,    label: 'Django' },
   { icon: FaFileExcel, label: 'Excel' },
+  { icon: SiPython,    label: 'Python' },
 ];
 
 function Home() {
@@ -44,9 +42,9 @@ function Home() {
           <h2 className="home-subtitle">
             <ScrambleText
               phrases={[
-                'Aspiring Data Analyst',
-                'Turning Data into Insights',
-                'ML & Software Developer',
+                'Entry-Level Data Analyst',
+                'SQL, Power BI, Excel, Python',
+                'Data analysis for business decisions',
               ]}
               className="scramble-phrase"
               scrambleDuration={900}
@@ -56,9 +54,9 @@ function Home() {
 
           {/* Bio */}
           <p className="home-description">
-            Passionate Computer Science student skilled in data analytics, machine learning,
-            and software development. Experienced in building data-driven dashboards,
-            predictive systems, and algorithm simulations.
+            Final-year Computer Science student at Lovely Professional University. I analyse
+            business data in SQL and Python, report it in Excel and Power BI, and explain what
+            the numbers mean. Open to internships and entry-level analyst roles in India.
           </p>
 
           {/* ── Tech Stack Icons ── */}

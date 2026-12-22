@@ -6,35 +6,53 @@ import './Projects.css';
 function Projects() {
   const projects = [
     {
-      title: 'Global Electronics Retail Analytics',
-      problemStatement: 'The enterprise lacked visibility into their global sales performance, making it difficult to identify critical revenue-driving regions and uncover hidden underperforming product categories.',
+      title: 'Retail Business Intelligence and Sales Analytics',
+      featured: true,
+      image: '/retail-dashboard.jpg',
+      imageAlt: 'Power BI overview page showing net sales, orders, customers and return rate for the retail project',
+      problemStatement: 'An online giftware retailer selling to 43 countries needs to know where revenue comes from, which customers and products matter most, and where value leaks out. I analysed 1.07 million transactions from a public dataset (UCI Online Retail II, 2009–2011).',
       insights: [
-        'Identified the top 3 most profitable core products driving over 40% of standard overall revenue.',
-        'Revealed key seasonal purchasing patterns, empowering stakeholders to aggressively optimize inventory restocks.'
+        'September to November brings in 37.5% of annual net sales.',
+        'The top 10% of registered customers generate 63% of registered-customer sales.',
+        'Orders above £1,000 are 9% of orders but 44% of sales.',
+        '22% of products make 80% of sales.',
+        'Limit: the data has no costs, so it measures sales, not profit.'
       ],
-      tools: ['Power BI', 'DAX', 'Excel'],
+      tools: ['SQL', 'Python', 'Excel', 'Power Query', 'Power BI', 'DAX'],
+      githubLink: 'https://github.com/Gnaneswar10/RETAIL-BUSINESS-INTELLIGENCE-AND-SALES-ANALYTICS'
+    },
+    {
+      title: 'Global Electronics Retail Analytics',
+      problemStatement: 'Which products, brands and countries drive revenue for a global electronics retailer? An interactive Power BI report with executive, product and customer pages.',
+      insights: [
+        'Computers are the largest category, at about 35% of revenue.',
+        'Customers in the United States bring in about 54% of revenue.',
+        'DAX measures cover sales, cost, profit, margin and revenue per customer.'
+      ],
+      tools: ['Power BI', 'Power Query', 'DAX'],
       githubLink: 'https://github.com/Gnaneswar10/PowerBI_Report_Retail_Analytics'
     },
     {
-      title: 'Diabetes Prediction System',
-      problemStatement: 'Healthcare professionals urgently required an early-warning diagnostic mechanism to rapidly identify patients at high risk of developing diabetes based on complex, intersecting clinical factors.',
+      title: 'Diabetes Prediction',
+      problemStatement: 'Can basic health measurements flag diabetes risk? I explored a 97,297-row health and lifestyle dataset and compared five classification models.',
       insights: [
-        'Engineered a highly accurate classification model, minimizing false negatives by precisely weighting patient glucose levels against BMI.',
-        'Developed an interactive dashboard enabling medical practitioners to instantly input live patient data and evaluate risk probabilities.'
+        'Near-perfect scores with all columns came from fields closely tied to the diagnosis, so they are not a realistic result.',
+        'A Random Forest on age, BMI, fasting glucose and blood pressure reached 70% accuracy.',
+        'This is a learning project, not a medical tool.'
       ],
-      tools: ['Python', 'Pandas', 'Scikit-learn', 'Streamlit'],
+      tools: ['Python', 'Pandas', 'Scikit-learn', 'Seaborn'],
       githubLink: 'https://github.com/Gnaneswar10/Predictive_Analytics_Diabetes'
     },
     {
-      title: 'Intelligent CPU Scheduler – Scheduling the CP',
-      problemStatement: 'Understanding complex Operating System scheduling algorithms like FCFS, SJF, and Round Robin can be difficult through theory alone; students need a visual, interactive way to compare their real-time performance.',
+      title: 'Intelligent CPU Scheduler (team project)',
+      problemStatement: 'CPU scheduling algorithms are hard to picture from theory alone. Our team built a web simulator that shows them step by step.',
       insights: [
-        'Developed an interactive simulator to visually demonstrate key CPU scheduling algorithms (FCFS, SJF, Round Robin, Priority Scheduling).',
-        'Used algorithmic techniques and real-time visualizations to allow users to compare performance metrics like waiting time and turnaround time dynamically.',
-        'Enhanced OS conceptual learning by providing side-by-side real-time visual comparisons of different scheduling strategies.'
+        'Covers FCFS, SJF, SRTF, Round Robin and Priority scheduling.',
+        'Shows Gantt charts, the ready queue, and waiting and turnaround times.'
       ],
-      tools: ['JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'C++'],
-      githubLink: 'https://github.com/Gnaneswar10/Intelligent_CPU_scheduler'
+      tools: ['JavaScript', 'HTML', 'CSS'],
+      githubLink: 'https://github.com/Gnaneswar10/Intelligent_CPU_scheduler',
+      liveLink: 'https://intelligent-cpu-scheduler-theta.vercel.app'
     }
   ];
 
@@ -42,7 +60,7 @@ function Projects() {
     <div className="page-wrapper container section-padding">
         <h2 className="section-title gradient-text">Featured Projects</h2>
         <p className="section-subtitle">
-          Showcasing my work in data analytics, machine learning, and software development.
+          Each project states the question, what I found, and the limits of the data.
         </p>
 
         <motion.div 
@@ -61,6 +79,7 @@ function Projects() {
           {projects.map((project, index) => (
             <motion.div 
               key={index}
+              className={project.featured ? 'project-featured' : undefined}
               variants={{
                 hidden: { opacity: 0, y: 30 },
                 visible: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 100, damping: 12 } }

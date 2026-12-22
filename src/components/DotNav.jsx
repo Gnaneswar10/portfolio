@@ -9,7 +9,6 @@ const sections = [
   { id: 'projects',       label: 'Projects' },
   { id: 'training',       label: 'Training' },
   { id: 'certifications', label: 'Certifications' },
-  { id: 'achievements',   label: 'Achievements' },
   { id: 'resume',         label: 'Resume' },
   { id: 'contact',        label: 'Contact' },
 ];

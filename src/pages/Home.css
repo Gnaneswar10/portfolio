@@ -354,3 +354,21 @@
     font-size: 1.2rem;
   }
 }
+
+/* Keep long text inside the column on small screens */
+.home-content {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .home-container {
+    grid-template-columns: minmax(0, 1fr);
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .stats-bar {
+    gap: 0.75rem;
+    padding: 0.8rem 0.9rem;
+  }
+}

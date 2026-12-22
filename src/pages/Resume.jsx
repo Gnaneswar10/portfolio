@@ -23,7 +23,7 @@ function Resume() {
     <div className="page-wrapper container section-padding resume-page">
       <h2 className="section-title gradient-text">My Resume</h2>
       <p className="section-subtitle">
-        Preview my professional resume or download it directly.
+        One page. Preview it here or download the PDF.
       </p>
 
       <motion.div 
@@ -40,21 +40,21 @@ function Resume() {
               <img src="/profile.jpg" alt="Gnaneswar Raju" className="sidebar-img" />
             </div>
             <h3>Gnaneswar Raju</h3>
-            <p className="gradient-text">Data Analyst & Developer</p>
+            <p className="gradient-text">Entry-Level Data Analyst</p>
           </div>
 
           <div className="sidebar-section">
             <h4><FaGraduationCap /> Education</h4>
-            <p><strong>B.Tech in Computer Science</strong><br/>Lovely Professional University<br/>Est. 2027</p>
+            <p><strong>B.Tech in Computer Science</strong><br/>Lovely Professional University<br/>Graduating 2027</p>
           </div>
 
           <div className="sidebar-section">
             <h4><FaMedal /> Core Competencies</h4>
             <div className="badge-container">
-              <span className="skill-tag">Java</span>
-              <span className="skill-tag">Machine Learning</span>
+              <span className="skill-tag">SQL</span>
               <span className="skill-tag">Power BI</span>
-              <span className="skill-tag">Python & SQL</span>
+              <span className="skill-tag">Excel</span>
+              <span className="skill-tag">Python</span>
             </div>
           </div>
 

@@ -6,17 +6,25 @@ import './Certifications.css';
 function Certifications() {
   const certs = [
     {
+      title: 'SQL (Basic)',
+      issuer: 'HackerRank',
+      date: 'Dec 2026',
+      description: 'Skills test covering SQL queries, joins and aggregation.',
+      skills: ['SQL'],
+      link: 'https://www.hackerrank.com/certificates/b3fa41e1c97a',
+    },
+    {
       title: 'Master Generative AI and Generative AI Tools',
       issuer: 'Udemy',
-      date: '2024',
-      description: 'Comprehensive course covering Generative AI concepts, tools, and practical applications using modern AI frameworks.',
+      date: 'Aug 2025',
+      description: 'Course on generative AI concepts and tools.',
       skills: ['Generative AI', 'Prompt Engineering', 'LLMs'],
       link: 'https://drive.google.com/file/d/1YZGpOB68Zk_qJ3xpJBxGNR7d3LPXlSiW/view',
     },
     {
       title: 'Computational Theory: Language Principle & Finite Automata',
-      issuer: 'Infosys',
-      date: '2024',
+      issuer: 'Infosys Springboard',
+      date: 'Aug 2025',
       description: 'In-depth study of formal languages, finite automata, and the theoretical foundations of computation.',
       skills: ['Automata Theory', 'Formal Languages', 'TOC'],
       link: 'https://drive.google.com/file/d/1giIwhTUuBKaF_xPepKQQ6q5wuQBmJNb4/view',
@@ -24,7 +32,7 @@ function Certifications() {
     {
       title: 'Social Networks',
       issuer: 'NPTEL',
-      date: '2023',
+      date: 'Oct 2025',
       description: 'Study of network structures, graph theory, information diffusion, and the science behind social networks.',
       skills: ['Graph Theory', 'Network Analysis', 'Data Science'],
       link: 'https://drive.google.com/file/d/1-dSBVaAJbDud9rvSOjEERm-8YFBkGNG2/view',
@@ -32,7 +40,7 @@ function Certifications() {
     {
       title: 'Legacy Responsive Web Design (300 hours)',
       issuer: 'freeCodeCamp',
-      date: '2023',
+      date: 'Oct 2023',
       description: '300-hour certification covering HTML, CSS, responsive layouts, flexbox, and accessibility standards.',
       skills: ['HTML', 'CSS', 'Flexbox', 'Responsive Design'],
       link: 'https://www.freecodecamp.org/certification/gnaeswarraju2006/responsive-web-design',

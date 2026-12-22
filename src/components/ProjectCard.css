@@ -186,3 +186,11 @@
   .project-title { font-size: 1.25rem; }
   .project-links { flex-direction: column; }
 }
+
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--card-border);
+  margin-bottom: 1.5rem;
+}

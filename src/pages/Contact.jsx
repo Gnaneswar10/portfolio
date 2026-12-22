@@ -42,7 +42,7 @@ function Contact() {
         >
           <h2 className="section-title gradient-text">Get In Touch</h2>
           <p className="section-subtitle">
-            Have a question or want to work together? Let's connect!
+            Email is the quickest way to reach me.
           </p>
         </motion.div>
 
@@ -56,7 +56,7 @@ function Contact() {
           >
             <h3 className="contact-heading">Contact Information</h3>
             <p className="contact-desc">
-              Fill out the form and I will get back to you within 24 hours.
+              Hiring for an analyst role or internship? Send me a message.
             </p>
             
             <div className="info-items">
@@ -84,7 +84,7 @@ function Contact() {
                 </div>
                 <div className="info-details">
                   <h4>Location</h4>
-                  <span>Remote / Relocation</span>
+                  <span>Punjab, India · open to relocate</span>
                 </div>
               </div>
             </div>

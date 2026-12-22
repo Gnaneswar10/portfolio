@@ -27,7 +27,7 @@ function About() {
         >
           <h2 className="section-title gradient-text">About Me</h2>
           <p className="section-subtitle">
-            My journey, background, and what drives my passion for technology.
+            Who I am and the work I am looking for.
           </p>
         </motion.div>
 
@@ -41,19 +41,13 @@ function About() {
           >
             <h3>Hi, I’m Gnaneswar Raju</h3>
             <p>
-              A dedicated Computer Science undergraduate specializing in Data Science, Analytics, and Software Development.
+              I like the part of analysis where a messy table turns into a decision: where the money comes from, what changed, and what someone should do about it.
             </p>
             <p>
-              I am passionate about building data-driven and efficient solutions that solve real-world problems. With a strong foundation in programming and analytics, I have hands-on experience developing interactive dashboards, machine learning models, and system-based applications using modern tools and technologies.
+              My main project analyses 1.07 million transactions from a UK online retailer. I cleaned the data in Python, answered 13 business questions in SQL, and reported the results in Excel and Power BI.
             </p>
             <p>
-              In addition to software development, I have developed a keen interest in Data Science and Analytics. I have worked extensively with tools like Excel and Power BI to analyze datasets, create key performance indicators, and generate meaningful insights that support data-driven decision-making. My projects reflect my ability to combine analytical thinking with practical implementation.
-            </p>
-            <p>
-              I am continuously enhancing my technical expertise by exploring advanced concepts in machine learning, data visualization, and system design. I enjoy working on projects that integrate data analysis with real-world applications, helping businesses and users make informed decisions.
-            </p>
-            <p>
-              Currently, I am pursuing a Bachelor of Technology in Computer Science and Engineering at Lovely Professional University. I am actively seeking opportunities where I can apply my skills, contribute to impactful projects, and grow as a data professional in a dynamic environment.
+              I am studying for a B.Tech in Computer Science and Engineering and graduate in 2027. I am looking for roles in data, business, BI, MIS, reporting or operations analysis, and I am open to relocating within India.
             </p>
           </motion.div>
 
@@ -68,21 +62,21 @@ function About() {
               <FaGraduationCap className="highlight-icon" />
               <h4>Education</h4>
               <p>Lovely Professional University</p>
-              <span>Data Science (2023-2027)</span>
+              <span>B.Tech CSE (2023–2027)</span>
             </motion.div>
             
             <motion.div className="highlight-card glass-card" variants={itemVariants}>
               <FaCodeBranch className="highlight-icon" />
               <h4>Focus Area</h4>
-              <p>Data & AI</p>
-              <span>Machine Learning & Analytics</span>
+              <p>Data analysis</p>
+              <span>Retail, sales and customer data</span>
             </motion.div>
 
             <motion.div className="highlight-card glass-card" variants={itemVariants}>
               <FaSeedling className="highlight-icon" />
-              <h4>Philosophy</h4>
-              <p>Continuous Growth</p>
-              <span>Lifelong learner & problem solver</span>
+              <h4>Looking for</h4>
+              <p>Analyst roles in India</p>
+              <span>Internships and full-time, 2027</span>
             </motion.div>
           </motion.div>
         </div>
